@@ -1,0 +1,314 @@
+/*Ethan Bell-u25004702*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+nav {
+    background-color: #1a1a2e;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav .logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav ul a:hover {
+    color: #e94560;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #1a1a2e;
+}
+
+.filter-section {
+    margin-bottom: 25px;
+}
+
+.filter-section label {
+    font-size: 14px;
+    margin-right: 8px;
+    font-weight: bold;
+}
+
+.filter-section select {
+    padding: 6px 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background: white;
+}
+
+.posts-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.post-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 18px;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    transition: box-shadow 0.2s;
+}
+
+.post-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.post-card .universe-tag {
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 3px 8px;
+    border-radius: 3px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.universe-tag.marvel {
+    background-color: #e23636;
+    color: white;
+}
+
+.universe-tag.dc {
+    background-color: #0057b8;
+    color: white;
+}
+
+.universe-tag.both {
+    background-color: #555;
+    color: white;
+}
+
+.post-card h2 {
+    font-size: 17px;
+    margin-bottom: 8px;
+    color: #1a1a2e;
+}
+
+.post-card .author {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.post-card .snippet {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+}
+
+.search-container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.search-container h1 {
+    margin-bottom: 20px;
+}
+
+.search-bar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 10px 14px;
+    font-size: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.search-bar button {
+    padding: 10px 20px;
+    background-color: #1a1a2e;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.search-bar button:hover {
+    background-color: #e94560;
+}
+
+.search-result {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 16px;
+    margin-bottom: 14px;
+    text-decoration: none;
+    display: block;
+    color: inherit;
+}
+
+.search-result:hover {
+    border-color: #1a1a2e;
+}
+
+.search-result h2 {
+    font-size: 17px;
+    color: #1a1a2e;
+    margin-bottom: 5px;
+}
+
+.search-result .meta {
+    font-size: 13px;
+    color: #777;
+}
+
+.post-page {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #1a1a2e;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.post-page h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #1a1a2e;
+}
+
+.post-meta {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.post-content {
+    background: white;
+    padding: 25px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.post-content h2 {
+    font-size: 20px;
+    margin: 20px 0 10px;
+    color: #1a1a2e;
+}
+
+.post-content h3 {
+    font-size: 17px;
+    margin: 15px 0 8px;
+}
+
+.post-content p {
+    margin-bottom: 14px;
+}
+
+.post-content blockquote {
+    border-left: 3px solid #e94560;
+    padding-left: 15px;
+    margin: 15px 0;
+    color: #555;
+    font-style: italic;
+}
+
+.post-content ul, .post-content ol {
+    margin: 10px 0 10px 25px;
+}
+
+.post-content li {
+    margin-bottom: 5px;
+}
+
+.post-content strong {
+    font-weight: bold;
+}
+
+.post-content em {
+    font-style: italic;
+}
+
+.message {
+    padding: 20px;
+    text-align: center;
+    color: #777;
+    font-size: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 13px;
+    color: #999;
+    border-top: 1px solid #ddd;
+}
+
+@media (max-width: 900px) {
+    .posts-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .posts-grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

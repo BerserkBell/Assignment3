@@ -1,0 +1,1 @@
+accidentally created my strapi project in my frontend folder/Nuxt folder and for some reason couldnt delete it
