@@ -1,1 +1,1 @@
-accidentally created my strapi project in my frontend folder/Nuxt folder and for some reason couldnt delete it
+accidentally created my strapi project in my frontend folder/Nuxt folder and for some reason couldnt delete it. i completely forgot about the github section and didnt start committing as soon as i started. Sat for hours trying to figure out why my posts werent showing on my blog only to realise that i left the slug blank/null on strapi. Once i fixed that, it finally worked and i was done. I also forgot to change the public settings on my "blog-post" inititially.
